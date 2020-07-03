@@ -37,7 +37,7 @@
 
 ## **Geo chart** :world_map:
 
->[Screenshot](https://github.com/udsgit/covid-19/blob/master/images_readme/geo.png)  
+>![Screenshot](https://github.com/udsgit/covid-19/blob/master/images_readme/geo.png)  
 > Represents the selected region in the form of a heat map.
 
 * **Filters:** Updates the map data according to the selected filter (total diagnosed, total active, total recovered or total - dead).

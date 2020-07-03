@@ -1,8 +1,5 @@
-# Wiki
-
-## **Table of contents**
-- [**Wiki**](#wiki)
-  - [**Table of contents**](#table-of-contents)
+# **Table of contents**
+- [**Table of contents**](#table-of-contents)
   - [**Region**](#region-pushpin)
   - [**Date**](#date-date)
   - [**Data**](#data-label)
